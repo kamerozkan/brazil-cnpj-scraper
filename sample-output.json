@@ -1,0 +1,777 @@
+[
+  {
+    "cnpj": "18236120000158",
+    "cnpjFormatted": "18.236.120/0001-58",
+    "legalName": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+    "tradeName": null,
+    "status": "ATIVA",
+    "statusCode": 2,
+    "statusDate": "2013-06-04",
+    "statusReason": "SEM MOTIVO",
+    "isActive": true,
+    "branchType": "MATRIZ",
+    "openingDate": "2013-06-04",
+    "legalNature": "Sociedade Anônima Fechada",
+    "legalNatureCode": 2054,
+    "companySize": "DEMAIS",
+    "shareCapitalBrl": 10872130000,
+    "mainCnaeCode": "6619-3/99",
+    "mainCnaeDescription": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente",
+    "simplesNacional": null,
+    "simplesOptInDate": null,
+    "mei": null,
+    "meiOptInDate": null,
+    "phone": "+1 555 0100",
+    "phone2": null,
+    "email": null,
+    "street": "RUA CAPOTE VALENTE",
+    "number": "120",
+    "complement": "ANDAR 01 AO 8 E 9 ANDAR CONJ 902 E 16 ANDAR",
+    "neighborhood": "PINHEIROS",
+    "city": "SAO PAULO",
+    "cityIbgeCode": 3550308,
+    "state": "SP",
+    "postalCode": "05409-000",
+    "fullAddress": "RUA CAPOTE VALENTE, 120, ANDAR 01 AO 8 E 9 ANDAR CONJ 902 E 16 ANDAR, PINHEIROS, SAO PAULO - SP, 05409-000",
+    "partnersCount": 16,
+    "source": "brasilapi.com.br",
+    "fetchedAt": "2026-12-11T09:14:00.242213+00:00",
+    "partners": [
+      {
+        "name": "ARTHUR FERREIRA VALADAO",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2021-08-03",
+        "ageRange": "Entre 31 a 40 anos",
+        "maskedDocument": "***897248**"
+      },
+      {
+        "name": "CLAUDIO DE NARDI QUEIROZ",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2026-05-08",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***313948**"
+      },
+      {
+        "name": "EDUARDO ALCEBIADES LOPES",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2023-06-16",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***160668**"
+      },
+      {
+        "name": "FABRICIO SOUZA DE LIMA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2025-08-05",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***624008**"
+      },
+      {
+        "name": "GABRIELA TUBA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2026-03-03",
+        "ageRange": "Entre 51 a 60 anos",
+        "maskedDocument": "***637348**"
+      },
+      {
+        "name": "JANINE ANGERT HEINEMAN",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2026-05-08",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***064107**"
+      },
+      {
+        "name": "JEREMY TAYLOR SELESNER",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2025-08-05",
+        "ageRange": "Entre 31 a 40 anos",
+        "maskedDocument": "***851581**"
+      },
+      {
+        "name": "JOAO RAFAEL MULLER BANZATO",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2024-10-10",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***746828**"
+      },
+      {
+        "name": "JULIANA AUGUSTO APARECIDA ROSCHEL DA SILVA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2025-05-16",
+        "ageRange": "Entre 51 a 60 anos",
+        "maskedDocument": "***143848**"
+      },
+      {
+        "name": "LIVIA MARTINES CHANES",
+        "role": "Presidente",
+        "roleCode": 16,
+        "entryDate": "2024-05-22",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***439358**"
+      },
+      {
+        "name": "MARIANA BACCHIN AFONSO",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2026-05-08",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***895118**"
+      },
+      {
+        "name": "MARISTELA OLIVEIRA CALAZANS DE SOUZA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2024-09-09",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***902817**"
+      },
+      {
+        "name": "MELINA YASKO YAMAMOTO VACOPOULOS VIDALLER",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2026-05-08",
+        "ageRange": "Entre 31 a 40 anos",
+        "maskedDocument": "***198578**"
+      },
+      {
+        "name": "RODRIGO SANTOS SILVA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2023-03-10",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***814574**"
+      },
+      {
+        "name": "TULIO MAIA GONZAGA DE OLIVEIRA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2025-05-16",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***772216**"
+      },
+      {
+        "name": "VALESCA CIDRONIO GOMES",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2025-02-27",
+        "ageRange": "Entre 31 a 40 anos",
+        "maskedDocument": "***552208**"
+      }
+    ],
+    "secondaryCnaes": [
+      {
+        "code": "5913-8/00",
+        "description": "Distribuição cinematográfica, de vídeo e de programas de televisão"
+      },
+      {
+        "code": "6204-0/00",
+        "description": "Consultoria em tecnologia da informação"
+      },
+      {
+        "code": "6209-1/00",
+        "description": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+      },
+      {
+        "code": "6461-1/00",
+        "description": "Holdings de instituições financeiras"
+      },
+      {
+        "code": "6462-0/00",
+        "description": "Holdings de instituições não-financeiras"
+      },
+      {
+        "code": "7319-0/02",
+        "description": "Promoção de vendas"
+      },
+      {
+        "code": "7490-1/04",
+        "description": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+      },
+      {
+        "code": "8291-1/00",
+        "description": "Atividades de cobranças e informações cadastrais"
+      },
+      {
+        "code": "8299-7/02",
+        "description": "Emissão de vales-alimentação, vales-transporte e similares"
+      },
+      {
+        "code": "8299-7/99",
+        "description": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+      }
+    ],
+    "taxRegimes": [
+      {
+        "year": 2016,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2017,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2018,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2019,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2020,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2021,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2022,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2023,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2024,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      }
+    ]
+  },
+  {
+    "cnpj": "03007331000141",
+    "cnpjFormatted": "03.007.331/0001-41",
+    "legalName": "MERCADO LIVRE BRASIL LTDA",
+    "tradeName": "MERCADO LIVRE",
+    "status": "ATIVA",
+    "statusCode": 2,
+    "statusDate": "2005-11-03",
+    "statusReason": "SEM MOTIVO",
+    "isActive": true,
+    "branchType": "MATRIZ",
+    "openingDate": "1999-02-12",
+    "legalNature": "Sociedade Empresária Limitada",
+    "legalNatureCode": 2062,
+    "companySize": "DEMAIS",
+    "shareCapitalBrl": 2250558200,
+    "mainCnaeCode": "7490-1/04",
+    "mainCnaeDescription": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários",
+    "simplesNacional": null,
+    "simplesOptInDate": null,
+    "mei": null,
+    "meiOptInDate": null,
+    "phone": "+1 555 0100",
+    "phone2": null,
+    "email": null,
+    "street": "AVENIDA DAS NACOES UNIDAS",
+    "number": "3003",
+    "complement": "LETRA PARTE A",
+    "neighborhood": "BONFIM",
+    "city": "OSASCO",
+    "cityIbgeCode": 3534401,
+    "state": "SP",
+    "postalCode": "06233-903",
+    "fullAddress": "AVENIDA DAS NACOES UNIDAS, 3003, LETRA PARTE A, BONFIM, OSASCO - SP, 06233-903",
+    "partnersCount": 5,
+    "source": "brasilapi.com.br",
+    "fetchedAt": "2026-12-11T09:14:00.544550+00:00",
+    "partners": [
+      {
+        "name": "FERNANDO YUNES ELIAS FRAIHA",
+        "role": "Administrador",
+        "roleCode": 5,
+        "entryDate": "2024-01-16",
+        "ageRange": "Entre 51 a 60 anos",
+        "maskedDocument": "***126658**"
+      },
+      {
+        "name": "JOAO PAULO SANTIN LIMA",
+        "role": "Administrador",
+        "roleCode": 5,
+        "entryDate": "2025-05-20",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***214259**"
+      },
+      {
+        "name": "LUIZ AUGUSTO GOMES DE MATTOS CAMPOS VERGUEIRO",
+        "role": "Administrador",
+        "roleCode": 5,
+        "entryDate": "2024-01-16",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***435448**"
+      },
+      {
+        "name": "MARCIO APARECIDO DE SOUZA",
+        "role": "Administrador",
+        "roleCode": 5,
+        "entryDate": "2026-11-12",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***647188**"
+      },
+      {
+        "name": "MERCADOLIBRE, INC.",
+        "role": "Sócio Pessoa Jurídica Domiciliado no Exterior",
+        "roleCode": 37,
+        "entryDate": "2010-01-12",
+        "ageRange": "Não se aplica",
+        "maskedDocument": "05528233"
+      }
+    ],
+    "secondaryCnaes": [
+      {
+        "code": "4619-2/00",
+        "description": "Representantes comerciais e agentes do comércio de mercadorias em geral não especializado"
+      },
+      {
+        "code": "4649-4/99",
+        "description": "Comércio atacadista de outros equipamentos e artigos de uso pessoal e doméstico não especificados anteriormente"
+      },
+      {
+        "code": "4652-4/00",
+        "description": "Comércio atacadista de componentes eletrônicos e equipamentos de telefonia e comunicação"
+      },
+      {
+        "code": "4693-1/00",
+        "description": "Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuários"
+      },
+      {
+        "code": "4772-5/00",
+        "description": "Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal"
+      },
+      {
+        "code": "4773-3/00",
+        "description": "Comércio varejista de artigos médicos e ortopédicos"
+      },
+      {
+        "code": "4789-0/99",
+        "description": "Comércio varejista de outros produtos não especificados anteriormente"
+      },
+      {
+        "code": "4930-2/01",
+        "description": "Transporte rodoviário de carga, exceto produtos perigosos e mudanças, municipal."
+      },
+      {
+        "code": "4930-2/02",
+        "description": "Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional"
+      },
+      {
+        "code": "5211-7/02",
+        "description": "Guarda-móveis"
+      },
+      {
+        "code": "5211-7/99",
+        "description": "Depósitos de mercadorias para terceiros, exceto armazéns gerais e guarda-móveis"
+      },
+      {
+        "code": "5229-0/99",
+        "description": "Outras atividades auxiliares dos transportes terrestres não especificadas anteriormente"
+      },
+      {
+        "code": "5250-8/03",
+        "description": "Agenciamento de cargas, exceto para o transporte marítimo"
+      },
+      {
+        "code": "5250-8/04",
+        "description": "Organização logística do transporte de carga"
+      },
+      {
+        "code": "5250-8/05",
+        "description": "Operador de transporte multimodal - OTM"
+      },
+      {
+        "code": "5320-2/01",
+        "description": "Serviços de malote não realizados pelo Correio Nacional"
+      },
+      {
+        "code": "5320-2/02",
+        "description": "Serviços de entrega rápida"
+      },
+      {
+        "code": "6201-5/01",
+        "description": "Desenvolvimento de programas de computador sob encomenda"
+      },
+      {
+        "code": "6202-3/00",
+        "description": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+      },
+      {
+        "code": "6203-1/00",
+        "description": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+      },
+      {
+        "code": "6209-1/00",
+        "description": "Suporte técnico, manutenção e outros serviços em tecnologia da informação"
+      },
+      {
+        "code": "6311-9/00",
+        "description": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+      },
+      {
+        "code": "6319-4/00",
+        "description": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+      },
+      {
+        "code": "6462-0/00",
+        "description": "Holdings de instituições não-financeiras"
+      },
+      {
+        "code": "7020-4/00",
+        "description": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica"
+      },
+      {
+        "code": "7319-0/99",
+        "description": "Outras atividades de publicidade não especificadas anteriormente"
+      },
+      {
+        "code": "8220-2/00",
+        "description": "Atividades de teleatendimento"
+      },
+      {
+        "code": "8230-0/01",
+        "description": "Serviços de organização de feiras, congressos, exposições e festas"
+      },
+      {
+        "code": "8299-7/99",
+        "description": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente"
+      },
+      {
+        "code": "8599-6/99",
+        "description": "Outras atividades de ensino não especificadas anteriormente"
+      }
+    ],
+    "taxRegimes": [
+      {
+        "year": 2016,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2017,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2018,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2019,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2020,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2021,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2022,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2023,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2024,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      }
+    ]
+  },
+  {
+    "cnpj": "47960950000121",
+    "cnpjFormatted": "47.960.950/0001-21",
+    "legalName": "MAGAZINE LUIZA S/A",
+    "tradeName": "MAGAZINE LUIZA",
+    "status": "ATIVA",
+    "statusCode": 2,
+    "statusDate": "2005-11-03",
+    "statusReason": "SEM MOTIVO",
+    "isActive": true,
+    "branchType": "MATRIZ",
+    "openingDate": "1966-10-24",
+    "legalNature": "Sociedade Anônima Aberta",
+    "legalNatureCode": 2046,
+    "companySize": "DEMAIS",
+    "shareCapitalBrl": 14202162000,
+    "mainCnaeCode": "4713-0/04",
+    "mainCnaeDescription": "Lojas de departamentos ou magazines, exceto lojas francas (Duty free)",
+    "simplesNacional": null,
+    "simplesOptInDate": null,
+    "mei": null,
+    "meiOptInDate": null,
+    "phone": "+1 555 0100",
+    "phone2": null,
+    "email": null,
+    "street": "RUA VOLUNTARIOS DA FRANCA",
+    "number": "1465",
+    "complement": null,
+    "neighborhood": "CENTRO",
+    "city": "FRANCA",
+    "cityIbgeCode": 3516200,
+    "state": "SP",
+    "postalCode": "14400-490",
+    "fullAddress": "RUA VOLUNTARIOS DA FRANCA, 1465, CENTRO, FRANCA - SP, 14400-490",
+    "partnersCount": 5,
+    "source": "brasilapi.com.br",
+    "fetchedAt": "2026-12-11T09:14:00.259943+00:00",
+    "partners": [
+      {
+        "name": "ANDRE LUIZ DE SOUZA FATALA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2019-09-11",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***571038**"
+      },
+      {
+        "name": "FABRICIO BITTAR GARCIA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2010-09-17",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***460718**"
+      },
+      {
+        "name": "FREDERICO TRAJANO INACIO RODRIGUES",
+        "role": "Presidente",
+        "roleCode": 16,
+        "entryDate": "2009-11-04",
+        "ageRange": "Entre 41 a 50 anos",
+        "maskedDocument": "***929608**"
+      },
+      {
+        "name": "MARIA ISABEL BONFIM DE OLIVEIRA",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2001-07-30",
+        "ageRange": "Entre 61 a 70 anos",
+        "maskedDocument": "***688188**"
+      },
+      {
+        "name": "ROBERTO BELLISSIMO RODRIGUES",
+        "role": "Diretor",
+        "roleCode": 10,
+        "entryDate": "2010-12-02",
+        "ageRange": "Entre 51 a 60 anos",
+        "maskedDocument": "***674028**"
+      }
+    ],
+    "secondaryCnaes": [
+      {
+        "code": "3329-5/01",
+        "description": "Serviços de montagem de móveis de qualquer material"
+      },
+      {
+        "code": "4623-1/09",
+        "description": "Comércio atacadista de alimentos para animais"
+      },
+      {
+        "code": "4635-4/01",
+        "description": "Comércio atacadista de água mineral"
+      },
+      {
+        "code": "4635-4/02",
+        "description": "Comércio atacadista de cerveja, chope e refrigerante"
+      },
+      {
+        "code": "4635-4/99",
+        "description": "Comércio atacadista de bebidas não especificadas anteriormente"
+      },
+      {
+        "code": "4646-0/01",
+        "description": "Comércio atacadista de cosméticos e produtos de perfumaria"
+      },
+      {
+        "code": "4646-0/02",
+        "description": "Comércio atacadista de produtos de higiene pessoal"
+      },
+      {
+        "code": "4649-4/08",
+        "description": "Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar"
+      },
+      {
+        "code": "4691-5/00",
+        "description": "Comércio atacadista de mercadorias em geral, com predominância de produtos alimentícios"
+      },
+      {
+        "code": "4693-1/00",
+        "description": "Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuários"
+      },
+      {
+        "code": "4711-3/02",
+        "description": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados"
+      },
+      {
+        "code": "4723-7/00",
+        "description": "Comércio varejista de bebidas"
+      },
+      {
+        "code": "4729-6/99",
+        "description": "Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente"
+      },
+      {
+        "code": "4753-9/00",
+        "description": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo"
+      },
+      {
+        "code": "4771-7/01",
+        "description": "Comércio varejista de produtos farmacêuticos, sem manipulação de fórmulas"
+      },
+      {
+        "code": "4771-7/04",
+        "description": "Comércio varejista de medicamentos veterinários"
+      },
+      {
+        "code": "4772-5/00",
+        "description": "Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal"
+      },
+      {
+        "code": "4774-1/00",
+        "description": "Comércio varejista de artigos de óptica"
+      },
+      {
+        "code": "4789-0/99",
+        "description": "Comércio varejista de outros produtos não especificados anteriormente"
+      },
+      {
+        "code": "5211-7/99",
+        "description": "Depósitos de mercadorias para terceiros, exceto armazéns gerais e guarda-móveis"
+      },
+      {
+        "code": "6202-3/00",
+        "description": "Desenvolvimento e licenciamento de programas de computador customizáveis"
+      },
+      {
+        "code": "6203-1/00",
+        "description": "Desenvolvimento e licenciamento de programas de computador não-customizáveis"
+      },
+      {
+        "code": "6311-9/00",
+        "description": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
+      },
+      {
+        "code": "6319-4/00",
+        "description": "Portais, provedores de conteúdo e outros serviços de informação na internet"
+      },
+      {
+        "code": "6619-3/02",
+        "description": "Correspondentes de instituições financeiras"
+      },
+      {
+        "code": "7311-4/00",
+        "description": "Agências de publicidade"
+      },
+      {
+        "code": "7312-2/00",
+        "description": "Agenciamento de espaços para publicidade, exceto em veículos de comunicação"
+      },
+      {
+        "code": "7319-0/02",
+        "description": "Promoção de vendas"
+      },
+      {
+        "code": "7319-0/04",
+        "description": "Consultoria em publicidade"
+      },
+      {
+        "code": "7319-0/99",
+        "description": "Outras atividades de publicidade não especificadas anteriormente"
+      },
+      {
+        "code": "7490-1/04",
+        "description": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários"
+      },
+      {
+        "code": "7729-2/02",
+        "description": "Aluguel de móveis, utensílios e aparelhos de uso doméstico e pessoal; instrumentos musicais"
+      },
+      {
+        "code": "7911-2/00",
+        "description": "Agências de viagens"
+      },
+      {
+        "code": "7912-1/00",
+        "description": "Operadores turísticos"
+      },
+      {
+        "code": "7990-2/00",
+        "description": "Serviços de reservas e outros serviços de turismo não especificados anteriormente"
+      }
+    ],
+    "taxRegimes": [
+      {
+        "year": 2016,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2017,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2018,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2019,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2020,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2021,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2022,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2023,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      },
+      {
+        "year": 2024,
+        "taxationForm": "LUCRO REAL",
+        "filingsCount": 1
+      }
+    ]
+  }
+]
